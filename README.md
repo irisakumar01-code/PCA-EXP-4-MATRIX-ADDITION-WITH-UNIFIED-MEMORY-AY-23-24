@@ -1,9 +1,9 @@
 # PCA-EXP-4-MATRIX-ADDITION-WITH-UNIFIED-MEMORY AY 23-24
 <h3>AIM:</h3>
-<h3>ENTER YOUR NAME</h3>
-<h3>ENTER YOUR REGISTER NO</h3>
-<h3>EX. NO</h3>
-<h3>DATE</h3>
+<h3>ENTER YOUR NAME: IRIS A</h3>
+<h3>ENTER YOUR REGISTER NO: 212225220040</h3>
+<h3>EX. NO: 4</h3>
+<h3>DATE: 1.12.26</h3>
 <h1> <align=center> MATRIX ADDITION WITH UNIFIED MEMORY </h3>
   Refer to the program sumMatrixGPUManaged.cu. Would removing the memsets below affect performance? If you can, check performance with nvprof or nvvp.</h3>
 
@@ -286,7 +286,8 @@ int main(int argc, char **argv)
 
 <img width="1332" height="595" alt="image" src="https://github.com/user-attachments/assets/df119bd6-66a3-4e8d-b960-a0e5dcedffd0" />
 
-![Uploading image.png…]()
+<img width="946" height="372" alt="image" src="https://github.com/user-attachments/assets/d59523ef-a3e0-440a-8a42-d6c06e38ef4b" />
+
 
 ## RESULT:
 Thus the program has been executed by using unified memory. It is observed that removing memset function has given more time
